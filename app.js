@@ -164,15 +164,23 @@ copyBtn?.addEventListener('click', async () => {
 
 const form = document.getElementById('brief-form');
 const formStatus = document.getElementById('form-status');
+
 form?.addEventListener('submit', (event) => {
   event.preventDefault();
   const nameInput = document.getElementById('full-name');
   const emailInput = document.getElementById('work-email');
+  const scopeInput = document.getElementById('scope-select');
+  const notesInput = document.getElementById('brief-notes');
   const errName = document.getElementById('err-full-name');
   const errEmail = document.getElementById('err-work-email');
 
-  const nameValid = Boolean(nameInput?.value.trim());
-  const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailInput?.value.trim() || '');
+  const name = nameInput?.value.trim() || '';
+  const email = emailInput?.value.trim() || '';
+  const scope = scopeInput?.value || 'General Inquiry';
+  const notes = notesInput?.value.trim() || '';
+
+  const nameValid = Boolean(name);
+  const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
   errName?.classList.toggle('hidden', nameValid);
   errEmail?.classList.toggle('hidden', emailValid);
@@ -184,7 +192,16 @@ form?.addEventListener('submit', (event) => {
     return;
   }
 
-  if (formStatus) formStatus.textContent = 'Brief captured locally. Connect a form endpoint before launch.';
+  const subject = encodeURIComponent(`New ${scope} Brief from ${name}`);
+  const body = encodeURIComponent(
+    `Name: ${name}\nReply Email: ${email}\nPrimary Focus: ${scope}\n\nProject Notes:\n${notes}`
+  );
+
+  window.location.href = `mailto:oedohenuniversity@gmail.com?subject=${subject}&body=${body}`;
+
+  if (formStatus) {
+    formStatus.textContent = 'Opening your email app addressed to oedohenuniversity@gmail.com...';
+  }
   form.reset();
 });
 
