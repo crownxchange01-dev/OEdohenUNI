@@ -70,3 +70,31 @@
     transition: none;
   }
 }
+
+/* Richer Institutional Color Bands */
+.hero-emerald {
+  background: linear-gradient(135deg, #07221A 0%, #0E3B2E 58%, #134C3C 100%);
+  color: #FAF7F2;
+}
+
+.hero-stats {
+  background: #0A2E23;
+  border-top: 1px solid rgba(229, 184, 91, 0.25);
+}
+
+.practice-card {
+  background: #FAF7F2;
+  border: 1px solid rgba(18, 23, 21, 0.12);
+  border-top-width: 4px;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.practice-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(7, 34, 26, 0.08);
+}
+
+.accent-emerald { border-top-color: #0E3B2E; }
+.accent-gold { border-top-color: #D49B38; }
+.accent-terracotta { border-top-color: #C85A32; }
+.accent-midnight { border-top-color: #07221A; }
