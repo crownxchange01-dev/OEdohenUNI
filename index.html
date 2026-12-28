@@ -3,15 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>O. Edohen University — Marketing, Sales, Advertising & Branding</title>
-  <!-- Google Fonts: Playfair Display (Editorial Serif) & Plus Jakarta Sans (Geometric Sans) -->
+  <title>O. Edohen University — Marketing, Sales, Advertising &amp; Branding</title>
+  <meta
+    name="description"
+    content="O. Edohen University is a high-performance growth agency specializing in Marketing, Sales, Advertising, and Branding—home to the Global Business Network (GBN)."
+  />
+  <meta name="theme-color" content="#0E3B2E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="O. Edohen University — Marketing, Sales, Advertising &amp; Branding" />
+  <meta
+    property="og:description"
+    content="The science of demand. The art of market dominance. Explore case files, inquire for partnership, and join the Global Business Network (GBN)."
+  />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -19,1361 +29,346 @@
         extend: {
           colors: {
             ivory: '#FAF7F2',
-            parchment: '#F1EBE1',
-            obsidian: '#141C1A',
-            mutedInk: '#4A5753',
-            hairline: '#DED6C8',
+            surface: '#F1ECE3',
             emeraldDeep: '#0E3B2E',
             emeraldNight: '#07221A',
-            gold: '#D49B38',
-            goldLight: '#E5B85B',
-            terracotta: '#C85A32',
-            tealDeep: '#134E4A',
-            whatsapp: '#25D366',
+            brass: '#7A5210',
+            gold: '#E5B85B',
+            terracotta: '#B84A27',
+            ink: '#121715',
+            muted: '#525A56'
           },
           fontFamily: {
             serif: ['"Playfair Display"', 'Georgia', 'serif'],
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-          },
-        },
-      },
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
     };
   </script>
-  <style>
-    /* Base editorial styling & smooth transitions */
-    body {
-      background-color: #FAF7F2;
-      color: #141C1A;
-      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "O. Edohen University",
+      "description": "Marketing, Sales, Advertising, and Branding agency and Global Business Network (GBN).",
+      "knowsAbout": ["Marketing", "Sales", "Advertising", "Branding", "Lead Generation"]
     }
-
-    /* Subtle tabular numerals for metrics */
-    .tabular-nums {
-      font-variant-numeric: tabular-nums;
-    }
-
-    /* Rich Hero Emerald Gradient with Subtle Gold Radial Glow */
-    .hero-emerald {
-      background:
-        radial-gradient(ellipse 80% 55% at 50% 0%, rgba(212, 155, 56, 0.20), transparent 65%),
-        radial-gradient(circle at 12% 88%, rgba(200, 90, 50, 0.16), transparent 45%),
-        linear-gradient(160deg, #07221A 0%, #0E3B2E 58%, #134E4A 100%);
-    }
-
-    /* Scroll reveal animation classes */
-    .reveal {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
-        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .reveal {
-        opacity: 1;
-        transform: none;
-        transition: none;
-      }
-    }
-
-    /* Slide-over drawer transitions */
-    .drawer-backdrop {
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.35s ease;
-    }
-    .drawer-backdrop.open {
-      opacity: 1;
-      pointer-events: auto;
-    }
-    .drawer-panel {
-      transform: translateX(100%);
-      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .drawer-panel.open {
-      transform: translateX(0);
-    }
-
-    /* Subtle architectural grid background for editorial visuals */
-    .arch-grid {
-      background-image: linear-gradient(to right, rgba(20, 28, 26, 0.06) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(20, 28, 26, 0.06) 1px, transparent 1px);
-      background-size: 28px 28px;
-    }
-    .arch-grid-light {
-      background-image: linear-gradient(to right, rgba(250, 247, 242, 0.07) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(250, 247, 242, 0.07) 1px, transparent 1px);
-      background-size: 28px 28px;
-    }
-
-    /* Custom selection color */
-    ::selection {
-      background-color: #D49B38;
-      color: #07221A;
-    }
-  </style>
+  </script>
 </head>
-<body class="bg-ivory text-obsidian overflow-x-hidden">
+<body class="bg-ivory text-ink font-sans antialiased selection:bg-emeraldDeep selection:text-ivory">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- 1. Minimal Sticky Header -->
-  <header
-    id="siteHeader"
-    class="sticky top-0 z-40 w-full bg-ivory/92 backdrop-blur-md border-b border-hairline transition-colors duration-300"
-  >
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
-      <!-- Left: Wordmark with gold geometric crest -->
-      <a href="#top" class="flex items-center gap-3 group focus:outline-none">
-        <span
-          class="w-9 h-9 border border-gold bg-emeraldNight text-goldLight flex items-center justify-center rounded-sm group-hover:bg-gold group-hover:text-emeraldNight transition-colors duration-300"
-          aria-hidden="true"
-        >
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
-            <path d="M12 3L4 7v6c0 4.5 3.4 7.7 8 9 4.6-1.3 8-4.5 8-9V7l-8-4z" />
-            <circle cx="12" cy="11.5" r="2.6" />
-            <path d="M9.5 16.5h5" />
-          </svg>
-        </span>
-        <div class="flex flex-col leading-none">
-          <div class="flex items-start gap-1.5">
-            <span class="font-serif text-base sm:text-lg font-semibold tracking-[0.06em] uppercase text-emeraldNight">
-              O. Edohen University
-            </span>
-            <span class="text-[9px] font-semibold tracking-[0.2em] uppercase text-terracotta mt-0.5 hidden sm:inline">
-              Agency
-            </span>
-          </div>
-          <span class="text-[10px] tracking-[0.22em] uppercase text-mutedInk mt-1 sm:hidden">
-            Agency
-          </span>
-        </div>
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur border-b border-ink/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-baseline gap-2 font-serif text-lg sm:text-xl font-semibold text-emeraldNight tracking-tight">
+        <span>O. Edohen University</span>
+        <span class="text-[10px] font-sans uppercase tracking-[0.2em] text-brass">Agency</span>
       </a>
 
-      <!-- Center/Right: Desktop Anchor Links -->
-      <nav class="hidden lg:flex items-center gap-8" aria-label="Primary Navigation">
-        <a href="#work" class="text-xs font-medium uppercase tracking-[0.16em] text-mutedInk hover:text-emeraldDeep transition-colors">
-          The Work
-        </a>
-        <a href="#practices" class="text-xs font-medium uppercase tracking-[0.16em] text-mutedInk hover:text-emeraldDeep transition-colors">
-          Practices
-        </a>
-        <a href="#methodology" class="text-xs font-medium uppercase tracking-[0.16em] text-mutedInk hover:text-emeraldDeep transition-colors">
-          Methodology
-        </a>
-        <a href="#gbn" class="text-xs font-semibold uppercase tracking-[0.16em] text-terracotta hover:text-emeraldDeep transition-colors">
-          GBN Community
-        </a>
-        <a href="#contact" class="text-xs font-medium uppercase tracking-[0.16em] text-mutedInk hover:text-emeraldDeep transition-colors">
-          Admissions
-        </a>
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-7 text-sm text-muted">
+        <a href="#practices" class="hover:text-emeraldDeep transition-colors">Practices</a>
+        <a href="#work" class="hover:text-emeraldDeep transition-colors">Work</a>
+        <a href="#methodology" class="hover:text-emeraldDeep transition-colors">Methodology</a>
+        <a href="#gbn" class="hover:text-emeraldDeep transition-colors">GBN</a>
       </nav>
 
-      <!-- Far Right: CTA & Mobile Menu Trigger -->
-      <div class="flex items-center gap-4">
+      <div class="flex items-center gap-3">
         <a
           href="#contact"
-          class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.18em] bg-emeraldDeep text-ivory border border-gold/50 hover:bg-gold hover:text-emeraldNight hover:border-gold transition-all duration-300"
+          class="hidden sm:inline-flex items-center px-4 py-2 text-xs uppercase tracking-[0.14em] font-semibold border border-emeraldDeep text-emeraldDeep hover:bg-emeraldDeep hover:text-ivory transition-colors"
         >
-          Inquire Now
+          Inquire
         </a>
         <button
-          id="mobileMenuBtn"
           type="button"
-          class="lg:hidden p-2.5 border border-hairline text-emeraldNight hover:border-emeraldDeep transition-colors"
-          aria-label="Open menu"
+          id="mobile-menu-btn"
+          class="md:hidden px-3 py-2 text-xs uppercase tracking-[0.14em] border border-ink/20 text-ink"
           aria-expanded="false"
+          aria-controls="mobile-nav"
         >
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-            <path d="M4 7h16M4 12h16M4 17h16" />
-          </svg>
+          Menu
         </button>
       </div>
     </div>
+
+    <nav id="mobile-nav" aria-label="Mobile" class="hidden md:hidden border-t border-ink/10 bg-ivory px-5 py-4 space-y-3 text-sm">
+      <a href="#practices" class="block py-1 text-ink">Practices</a>
+      <a href="#work" class="block py-1 text-ink">Work</a>
+      <a href="#methodology" class="block py-1 text-ink">Methodology</a>
+      <a href="#gbn" class="block py-1 text-ink">Global Business Network (GBN)</a>
+      <a href="#contact" class="block py-2 text-center font-semibold bg-emeraldDeep text-ivory">Inquire Now</a>
+    </nav>
   </header>
 
-  <!-- Mobile Slide-Over Menu -->
-  <div id="mobileMenuBackdrop" class="drawer-backdrop fixed inset-0 z-50 bg-emeraldNight/60 backdrop-blur-xs lg:hidden">
-    <div
-      id="mobileMenuPanel"
-      class="drawer-panel absolute right-0 top-0 bottom-0 w-72 max-w-[85vw] bg-ivory border-l border-hairline flex flex-col justify-between p-8"
-    >
-      <div>
-        <div class="flex items-center justify-between pb-6 border-b border-hairline">
-          <span class="font-serif text-sm uppercase tracking-[0.14em] font-semibold text-emeraldNight">Navigation</span>
-          <button
-            id="mobileMenuClose"
-            type="button"
-            class="p-2 text-mutedInk hover:text-emeraldNight transition-colors"
-            aria-label="Close menu"
-          >
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-              <path d="M6 6l12 12M18 6L6 18" />
-            </svg>
-          </button>
-        </div>
-        <nav class="mt-8 flex flex-col gap-5" aria-label="Mobile Navigation">
-          <a href="#work" class="mobile-nav-link text-lg font-serif text-emeraldNight hover:text-terracotta transition-colors">
-            The Work
-          </a>
-          <a href="#practices" class="mobile-nav-link text-lg font-serif text-emeraldNight hover:text-terracotta transition-colors">
-            Practices
-          </a>
-          <a href="#methodology" class="mobile-nav-link text-lg font-serif text-emeraldNight hover:text-terracotta transition-colors">
-            Methodology
-          </a>
-          <a href="#gbn" class="mobile-nav-link text-lg font-serif text-terracotta hover:text-emeraldDeep transition-colors">
-            GBN Community
-          </a>
-          <a href="#contact" class="mobile-nav-link text-lg font-serif text-emeraldNight hover:text-terracotta transition-colors">
-            Admissions
-          </a>
-        </nav>
-      </div>
-      <div class="pt-6 border-t border-hairline">
-        <a
-          href="#contact"
-          class="mobile-nav-link w-full inline-flex items-center justify-center px-5 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] bg-emeraldDeep text-ivory hover:bg-gold hover:text-emeraldNight transition-colors"
-        >
-          Inquire Now
-        </a>
-        <p class="text-[11px] text-mutedInk mt-4 leading-relaxed">
-          Private Client Inquiries Only.<br />inquiries@oedohenuniversity.com
-        </p>
-      </div>
-    </div>
-  </div>
-
   <main id="top">
-    <!-- 2. Hero Section (Rich Royal Emerald & Gold Editorial Composition) -->
-    <section class="relative hero-emerald text-ivory border-b-2 border-gold/60 overflow-hidden">
-      <div class="absolute inset-0 arch-grid-light opacity-50 pointer-events-none" aria-hidden="true"></div>
-
-      <div class="relative max-w-5xl mx-auto px-5 sm:px-8 lg:px-12 pt-20 pb-20 sm:pt-28 sm:pb-28 lg:pt-32 lg:pb-32 text-center">
-        <!-- Eyebrow -->
-        <p class="reveal text-[11px] sm:text-xs font-semibold uppercase tracking-[0.28em] text-goldLight/90 mb-6">
-          Established for Commercial Excellence
+    <section id="main-content" class="border-b border-ink/10 bg-ivory">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 pt-16 pb-14 sm:pt-24 sm:pb-20 text-center">
+        <p class="text-[11px] uppercase tracking-[0.24em] text-brass font-semibold mb-4">
+          Commercial Growth Institution
         </p>
-
-        <!-- Central Hero Title -->
-        <h1 class="reveal font-serif text-4xl sm:text-6xl lg:text-[4.85rem] font-medium tracking-[-0.02em] leading-[1.06] text-ivory">
+        <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-semibold text-emeraldNight tracking-tight leading-[1.06]">
           O. Edohen University
         </h1>
-
-        <!-- Discipline Strip directly below the central title -->
-        <div
-          class="reveal mt-7 mb-9 inline-grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-center gap-x-4 sm:gap-x-5 gap-y-2.5 border-y border-gold/40 py-3.5 px-6 sm:px-8 bg-emeraldNight/45 backdrop-blur-xs"
+        <ul
           aria-label="Core Disciplines"
+          class="mt-5 grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-[13px] uppercase tracking-[0.22em] font-semibold text-brass"
         >
-          <span class="text-[12px] sm:text-[13px] font-semibold uppercase tracking-[0.24em] text-goldLight">
-            Marketing
-          </span>
-          <span class="hidden sm:inline text-terracotta text-sm" aria-hidden="true">&bull;</span>
-          <span class="text-[12px] sm:text-[13px] font-semibold uppercase tracking-[0.24em] text-goldLight">
-            Sales
-          </span>
-          <span class="hidden sm:inline text-terracotta text-sm" aria-hidden="true">&bull;</span>
-          <span class="text-[12px] sm:text-[13px] font-semibold uppercase tracking-[0.24em] text-goldLight">
-            Advertising
-          </span>
-          <span class="hidden sm:inline text-terracotta text-sm" aria-hidden="true">&bull;</span>
-          <span class="text-[12px] sm:text-[13px] font-semibold uppercase tracking-[0.24em] text-goldLight">
-            Branding
-          </span>
-        </div>
+          <li>Marketing</li>
+          <li aria-hidden="true" class="hidden sm:inline text-ink/30">&middot;</li>
+          <li>Sales</li>
+          <li aria-hidden="true" class="hidden sm:inline text-ink/30">&middot;</li>
+          <li>Advertising</li>
+          <li aria-hidden="true" class="hidden sm:inline text-ink/30">&middot;</li>
+          <li>Branding</li>
+        </ul>
 
-        <!-- Supporting Statement -->
-        <p class="reveal font-serif italic text-xl sm:text-2xl lg:text-[1.8rem] text-ivory/95 leading-snug max-w-2xl mx-auto">
-          The science of demand. The art of market dominance.
+        <p class="mt-8 max-w-2xl mx-auto text-base sm:text-lg text-muted leading-relaxed">
+          We build revenue-ready brand systems, high-intent sales pipelines, and disciplined advertising for category contenders.
         </p>
 
-        <!-- Subheadline -->
-        <p class="reveal mt-5 text-sm sm:text-base text-ivory/75 leading-relaxed max-w-xl mx-auto font-normal">
-          We engineer high-velocity lead generation, iconic brand architecture, and multi-channel advertising systems for ambitious market leaders.
-        </p>
-
-        <!-- CTAs -->
-        <div class="reveal mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
+        <div class="mt-9 flex flex-wrap items-center justify-center gap-4">
           <a
             href="#contact"
-            class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 text-xs font-semibold uppercase tracking-[0.2em] bg-gold text-emeraldNight hover:bg-goldLight transition-colors duration-300 shadow-lg shadow-emeraldNight/40"
+            class="px-6 py-3 text-xs sm:text-sm uppercase tracking-[0.14em] font-semibold bg-emeraldDeep text-ivory hover:bg-emeraldNight transition-colors"
           >
-            Initiate Consultation
+            Start a Brief
           </a>
           <a
             href="#work"
-            class="group w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 text-xs font-semibold uppercase tracking-[0.2em] border border-ivory/35 text-ivory hover:border-goldLight hover:text-goldLight transition-colors duration-300"
+            class="px-6 py-3 text-xs sm:text-sm uppercase tracking-[0.14em] font-semibold border border-ink/20 text-ink hover:border-emeraldDeep hover:text-emeraldDeep transition-colors"
           >
-            <span>Explore Case Files</span>
-            <svg
-              class="w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-300"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-            >
-              <path d="M5 12h14M13 6l6 6-6 6" />
-            </svg>
+            View Case Files
           </a>
         </div>
       </div>
-    </section>
 
-    <!-- 3. The Institutional Metrics (Vibrant Accented Proof Strip) -->
-    <section aria-label="Institutional Metrics" class="bg-parchment border-b border-hairline">
-      <div class="max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-4 divide-y divide-x lg:divide-y-0 divide-hairline">
-        <div class="reveal px-6 py-10 sm:px-10 sm:py-12 text-center border-t-2 border-emeraldDeep lg:border-t-0">
-          <p class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-emeraldDeep tabular-nums">
-            &#8358;140B+
-          </p>
-          <p class="mt-2.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-mutedInk">
-            Pipeline Generated
-          </p>
-        </div>
-        <div class="reveal px-6 py-10 sm:px-10 sm:py-12 text-center border-t-2 border-terracotta lg:border-t-0">
-          <p class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-terracotta tabular-nums">
-            14.2x
-          </p>
-          <p class="mt-2.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-mutedInk">
-            Average CAC-to-LTV
-          </p>
-        </div>
-        <div class="reveal px-6 py-10 sm:px-10 sm:py-12 text-center">
-          <p class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-gold tabular-nums">
-            82+
-          </p>
-          <p class="mt-2.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-mutedInk">
-            Market-Defining Brands Scaled
-          </p>
-        </div>
-        <div class="reveal px-6 py-10 sm:px-10 sm:py-12 text-center">
-          <p class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-tealDeep tabular-nums">
-            100%
-          </p>
-          <p class="mt-2.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-mutedInk">
-            Performance-Driven Architecture
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Core Practices (Colorful-Accented Capabilities Matrix) -->
-    <section id="practices" class="py-20 sm:py-28 lg:py-32 border-b border-hairline">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
-        <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-14 border-b border-hairline">
-          <div class="max-w-2xl">
-            <p class="text-[11px] font-semibold uppercase tracking-[0.25em] text-terracotta mb-3">
-              Core Practices
-            </p>
-            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.015em] text-emeraldNight">
-              Four disciplines. One commercial engine.
-            </h2>
+      <div class="border-t border-ink/10 bg-surface">
+        <dl class="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-ink/10">
+          <div class="px-6 py-5">
+            <dt class="text-[11px] uppercase tracking-[0.16em] text-muted">Pipeline Influenced</dt>
+            <dd class="mt-1 font-serif text-2xl text-emeraldNight tabular-nums">$120M+</dd>
           </div>
-          <p class="text-sm sm:text-base text-mutedInk max-w-md leading-relaxed">
-            Every engagement integrates strategic clarity with relentless execution across acquisition, persuasion, and brand equity.
+          <div class="px-6 py-5">
+            <dt class="text-[11px] uppercase tracking-[0.16em] text-muted">Avg. CAC-to-LTV</dt>
+            <dd class="mt-1 font-serif text-2xl text-emeraldNight tabular-nums">14.2x</dd>
+          </div>
+          <div class="px-6 py-5">
+            <dt class="text-[11px] uppercase tracking-[0.16em] text-muted">Brands Scaled</dt>
+            <dd class="mt-1 font-serif text-2xl text-emeraldNight tabular-nums">82+</dd>
+          </div>
+          <div class="px-6 py-5">
+            <dt class="text-[11px] uppercase tracking-[0.16em] text-muted">Response SLA</dt>
+            <dd class="mt-1 font-serif text-2xl text-emeraldNight tabular-nums">&lt; 24 hrs</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="practices" class="py-16 sm:py-24 border-b border-ink/10 reveal">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="grid lg:grid-cols-12 gap-6 items-end mb-12">
+          <div class="lg:col-span-7">
+            <p class="text-[11px] uppercase tracking-[0.22em] text-brass font-semibold">Core Practices</p>
+            <h2 class="mt-2 font-serif text-3xl sm:text-4xl text-emeraldNight">Four disciplines, one revenue engine.</h2>
+          </div>
+          <p class="lg:col-span-5 text-sm sm:text-base text-muted">
+            Every engagement pairs positioning clarity with measurable acquisition mechanics.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 border-x border-b border-hairline">
-          <!-- Practice 01 (Emerald) -->
-          <article class="reveal p-8 sm:p-12 border-t-4 border-t-emeraldDeep border-b md:border-r border-hairline bg-ivory hover:bg-parchment/60 transition-colors duration-300">
-            <div class="flex items-center justify-between mb-8">
-              <span class="font-serif text-2xl font-semibold text-emeraldDeep tabular-nums">01</span>
-              <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-ivory bg-emeraldDeep px-3 py-1">
-                Marketing
-              </span>
-            </div>
-            <h3 class="font-serif text-2xl sm:text-[1.75rem] font-medium text-emeraldNight mb-4">
-              Marketing Strategy &amp; Positioning
-            </h3>
-            <p class="text-sm sm:text-[15px] text-mutedInk leading-relaxed mb-7">
-              We architect category positioning that separates market leaders from commoditized competitors before a single campaign goes live.
+        <div class="grid md:grid-cols-2 gap-6">
+          <article class="p-7 bg-surface border border-ink/10">
+            <span class="text-xs font-semibold tracking-[0.18em] text-brass tabular-nums">01</span>
+            <h3 class="mt-3 font-serif text-2xl text-emeraldNight">Marketing</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              Go-to-market architecture, category messaging, lifecycle retention, and launch sequencing.
             </p>
-            <ul class="space-y-2.5 text-sm text-obsidian/85 border-t border-hairline pt-6">
-              <li class="flex items-center gap-3">
-                <span class="w-1.5 h-1.5 bg-emeraldDeep rounded-full shrink-0"></span>
-                <span>Category design &amp; competitive differentiation</span>
-              </li>
-              <li class="flex items-center gap-3">
-                <span class="w-1.5 h-1.5 bg-emeraldDeep rounded-full shrink-0"></span>
-                <span>Go-to-market (GTM) launch architecture</span>
-              </li>
-              <li class="flex items-center gap-3">
-                <span class="w-1.5 h-1.5 bg-emeraldDeep rounded-full shrink-0"></span>
-                <span>Market intelligence &amp; buyer psychology research</span>
-              </li>
-            </ul>
           </article>
-
-          <!-- Practice 02 (Terracotta) -->
-          <article class="reveal p-8 sm:p-12 border-t-4 border-t-terracotta border-b border-hairline bg-ivory hover:bg-parchment/60 transition-colors duration-300">
-            <div class="flex items-center justify-between mb-8">
-              <span class="font-serif text-2xl font-semibold text-terracotta tabular-nums">02</span>
-              <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-ivory bg-terracotta px-3 py-1">
-                Sales &amp; Leads
-              </span>
-            </div>
-            <h3 class="font-serif text-2xl sm:text-[1.75rem] font-medium text-emeraldNight mb-4">
-              Lead &amp; Sales Generation
-            </h3>
-            <p class="text-sm sm:text-[15px] text-mutedInk leading-relaxed mb-7">
-              Predictable, high-intent inbound and outbound pipelines engineered to lower acquisition cost and accelerate deal velocity.
+          <article class="p-7 bg-surface border border-ink/10">
+            <span class="text-xs font-semibold tracking-[0.18em] text-brass tabular-nums">02</span>
+            <h3 class="mt-3 font-serif text-2xl text-emeraldNight">Sales</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              Outbound and inbound demand capture, qualification flows, and conversion-focused collateral.
             </p>
-            <ul class="space-y-2.5 text-sm text-obsidian/85 border-t border-hairline pt-6">
-              <li class="flex items-center gap-3">
-                <span class="w-1.5 h-1.5 bg-terracotta rounded-full shrink-0"></span>
-                <span>Paid performance &amp; demand capture</span>
-              </li>
-              <li class="flex items-center gap-3">
-                <span class="w-1.5 h-1.5 bg-terracotta rounded-full shrink-0"></span>
-                <span>High-intent funnel &amp; conversion engineering</span>
-              </li>
-              <li class="flex items-center gap-3">
-                <span class="w-1.5 h-1.5 bg-terracotta rounded-full shrink-0"></span>
-                <span>Sales enablement &amp; pipeline acceleration</span>
-              </li>
-            </ul>
           </article>
-
-          <!-- Practice 03 (Imperial Gold) -->
-          <article class="reveal p-8 sm:p-12 border-t-4 border-t-gold border-b md:border-b-0 md:border-r border-hairline bg-ivory hover:bg-parchment/60 transition-colors duration-300">
-            <div class="flex items-center justify-between mb-8">
-              <span class="font-serif text-2xl font-semibold text-gold tabular-nums">03</span>
-              <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-emeraldNight bg-gold px-3 py-1">
-                Advertising
-              </span>
-            </div>
-            <h3 class="font-serif text-2xl sm:text-[1.75rem] font-medium text-emeraldNight mb-4">
-              High-Impact Advertising
-            </h3>
-            <p class="text-sm sm:text-[15px] text-mutedInk leading-relaxed mb-7">
-              Campaigns built with editorial taste and quantitative discipline—commanding attention across digital, outdoor, and executive channels.
+          <article class="p-7 bg-surface border border-ink/10">
+            <span class="text-xs font-semibold tracking-[0.18em] text-brass tabular-nums">03</span>
+            <h3 class="mt-3 font-serif text-2xl text-emeraldNight">Advertising</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              Creative testing systems, paid social and search media buying, and budget reallocation loops.
             </p>
-            <ul class="space-y-2.5 text-sm text-obsidian/85 border-t border-hairline pt-6">
-              <li class="flex items-center gap-3">
-                <span class="w-1.5 h-1.5 bg-gold rounded-full shrink-0"></span>
-                <span>Art direction &amp; flagship campaign creative</span>
-              </li>
-              <li class="flex items-center gap-3">
-                <span class="w-1.5 h-1.5 bg-gold rounded-full shrink-0"></span>
-                <span>Omnichannel media buying &amp; placement</span>
-              </li>
-              <li class="flex items-center gap-3">
-                <span class="w-1.5 h-1.5 bg-gold rounded-full shrink-0"></span>
-                <span>Programmatic scale &amp; attribution modeling</span>
-              </li>
-            </ul>
           </article>
-
-          <!-- Practice 04 (Deep Teal) -->
-          <article class="reveal p-8 sm:p-12 border-t-4 border-t-tealDeep bg-ivory hover:bg-parchment/60 transition-colors duration-300">
-            <div class="flex items-center justify-between mb-8">
-              <span class="font-serif text-2xl font-semibold text-tealDeep tabular-nums">04</span>
-              <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-ivory bg-tealDeep px-3 py-1">
-                Branding
-              </span>
-            </div>
-            <h3 class="font-serif text-2xl sm:text-[1.75rem] font-medium text-emeraldNight mb-4">
-              Brand &amp; Identity Architecture
-            </h3>
-            <p class="text-sm sm:text-[15px] text-mutedInk leading-relaxed mb-7">
-              We craft enduring visual identities and executive messaging systems that elevate perceived value and command pricing power.
+          <article class="p-7 bg-surface border border-ink/10">
+            <span class="text-xs font-semibold tracking-[0.18em] text-brass tabular-nums">04</span>
+            <h3 class="mt-3 font-serif text-2xl text-emeraldNight">Branding</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              Identity systems, typography standards, executive narratives, and trust assets that command pricing power.
             </p>
-            <ul class="space-y-2.5 text-sm text-obsidian/85 border-t border-hairline pt-6">
-              <li class="flex items-center gap-3">
-                <span class="w-1.5 h-1.5 bg-tealDeep rounded-full shrink-0"></span>
-                <span>Visual identity systems &amp; design guidelines</span>
-              </li>
-              <li class="flex items-center gap-3">
-                <span class="w-1.5 h-1.5 bg-tealDeep rounded-full shrink-0"></span>
-                <span>Elite verbal messaging &amp; narrative strategy</span>
-              </li>
-              <li class="flex items-center gap-3">
-                <span class="w-1.5 h-1.5 bg-tealDeep rounded-full shrink-0"></span>
-                <span>Brand equity, packaging &amp; digital presence</span>
-              </li>
-            </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 5. Selected Case Files ("The Work") -->
-    <section id="work" class="py-20 sm:py-28 lg:py-32 bg-parchment/55 border-b border-hairline">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
-        <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-8 mb-12">
+    <section id="work" class="py-16 sm:py-24 border-b border-ink/10 reveal">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
-            <p class="text-[11px] font-semibold uppercase tracking-[0.25em] text-terracotta mb-3">
-              Selected Case Files
-            </p>
-            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.015em] text-emeraldNight">
-              The Work
-            </h2>
+            <p class="text-[11px] uppercase tracking-[0.22em] text-brass font-semibold">Selected Case Files</p>
+            <h2 class="mt-2 font-serif text-3xl sm:text-4xl text-emeraldNight">Documented commercial outcomes.</h2>
           </div>
 
-          <!-- Interactive Category Filter Tabs -->
-          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter case studies">
-            <button
-              type="button"
-              data-filter="All"
-              class="filter-btn px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] border border-terracotta bg-terracotta text-ivory transition-all duration-200"
-            >
-              All
-            </button>
-            <button
-              type="button"
-              data-filter="Lead Gen"
-              class="filter-btn px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] border border-hairline bg-ivory text-mutedInk hover:border-emeraldDeep hover:text-emeraldDeep transition-all duration-200"
-            >
-              Lead Gen
-            </button>
-            <button
-              type="button"
-              data-filter="Branding"
-              class="filter-btn px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] border border-hairline bg-ivory text-mutedInk hover:border-emeraldDeep hover:text-emeraldDeep transition-all duration-200"
-            >
-              Branding
-            </button>
-            <button
-              type="button"
-              data-filter="Advertising"
-              class="filter-btn px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] border border-hairline bg-ivory text-mutedInk hover:border-emeraldDeep hover:text-emeraldDeep transition-all duration-200"
-            >
-              Advertising
-            </button>
+          <div role="group" aria-label="Filter case studies" class="flex flex-wrap gap-2" id="case-filters">
+            <button type="button" data-filter="All" aria-pressed="true" class="filter-btn is-active px-3.5 py-1.5 text-xs uppercase tracking-[0.14em] border">All</button>
+            <button type="button" data-filter="Marketing" aria-pressed="false" class="filter-btn px-3.5 py-1.5 text-xs uppercase tracking-[0.14em] border">Marketing</button>
+            <button type="button" data-filter="Sales" aria-pressed="false" class="filter-btn px-3.5 py-1.5 text-xs uppercase tracking-[0.14em] border">Sales</button>
+            <button type="button" data-filter="Advertising" aria-pressed="false" class="filter-btn px-3.5 py-1.5 text-xs uppercase tracking-[0.14em] border">Advertising</button>
+            <button type="button" data-filter="Branding" aria-pressed="false" class="filter-btn px-3.5 py-1.5 text-xs uppercase tracking-[0.14em] border">Branding</button>
           </div>
         </div>
 
-        <div id="caseGrid" class="grid grid-cols-1 md:grid-cols-2 gap-8"></div>
+        <div id="case-grid" class="grid md:grid-cols-3 gap-6 min-h-[260px]"></div>
       </div>
     </section>
 
-    <!-- 6. The Methodology ("The Curriculum") -->
-    <section id="methodology" class="py-20 sm:py-28 lg:py-32 border-b border-hairline">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
-        <div class="reveal max-w-2xl mb-16">
-          <p class="text-[11px] font-semibold uppercase tracking-[0.25em] text-terracotta mb-3">
-            The Curriculum
+    <section id="methodology" class="py-16 sm:py-24 border-b border-ink/10 reveal">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="max-w-xl mb-12">
+          <p class="text-[11px] uppercase tracking-[0.22em] text-brass font-semibold">Methodology</p>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl text-emeraldNight">Three-stage execution cadence.</h2>
+        </div>
+
+        <ol class="grid md:grid-cols-3 gap-6">
+          <li class="p-6 border-t-2 border-emeraldDeep bg-ivory">
+            <span class="text-xs font-semibold text-brass tabular-nums">01 &middot; Weeks 1–2</span>
+            <h3 class="mt-2 font-serif text-xl text-emeraldNight">Diagnostic &amp; Positioning</h3>
+            <p class="mt-2 text-sm text-muted">Audit funnel leakage, buyer objections, and competitive differentiation.</p>
+          </li>
+          <li class="p-6 border-t-2 border-gold bg-ivory">
+            <span class="text-xs font-semibold text-brass tabular-nums">02 &middot; Weeks 3–6</span>
+            <h3 class="mt-2 font-serif text-xl text-emeraldNight">System &amp; Asset Build</h3>
+            <p class="mt-2 text-sm text-muted">Ship brand guidelines, sales capture paths, and multi-channel ad variants.</p>
+          </li>
+          <li class="p-6 border-t-2 border-terracotta bg-ivory">
+            <span class="text-xs font-semibold text-brass tabular-nums">03 &middot; Ongoing</span>
+            <h3 class="mt-2 font-serif text-xl text-emeraldNight">Compounding Scale</h3>
+            <p class="mt-2 text-sm text-muted">Reallocate spend toward verified revenue cohorts and expand offer depth.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="gbn" class="py-16 sm:py-24 bg-emeraldNight text-ivory reveal">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="border border-gold/30 bg-emeraldDeep/70 p-8 sm:p-12">
+          <p class="text-[11px] uppercase tracking-[0.24em] text-gold font-semibold">Community</p>
+          <h2 class="mt-3 font-serif text-3xl sm:text-5xl">Global Business Network (GBN)</h2>
+          <p class="mt-4 max-w-2xl text-sm sm:text-base text-ivory/85 leading-relaxed">
+            A private WhatsApp room for founders, operators, and revenue leaders exchanging campaign teardowns, referral intros, and market notes.
           </p>
-          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.015em] text-emeraldNight">
-            A disciplined three-phase methodology.
-          </h2>
-        </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-3 border-t border-b border-hairline divide-y lg:divide-y-0 lg:divide-x divide-hairline">
-          <div class="reveal py-10 lg:py-12 lg:pr-10">
-            <span class="inline-block text-[10px] font-semibold uppercase tracking-[0.24em] text-ivory bg-emeraldDeep px-3 py-1">
-              Phase 01
-            </span>
-            <h3 class="mt-5 font-serif text-2xl font-medium text-emeraldNight">
-              Diagnosis &amp; Brand Audit
-            </h3>
-            <p class="mt-4 text-sm sm:text-[15px] text-mutedInk leading-relaxed">
-              We dissect your baseline funnel, unit economics, market positioning, and competitive whitespace to uncover the highest-leverage growth constraints.
-            </p>
-            <div class="mt-7 pt-5 border-t border-hairline flex items-center justify-between text-xs uppercase tracking-[0.16em] text-mutedInk">
-              <span>Weeks 01–02</span>
-              <span class="text-emeraldDeep font-semibold">Diagnostic Dossier</span>
-            </div>
-          </div>
-
-          <div class="reveal py-10 lg:py-12 lg:px-10">
-            <span class="inline-block text-[10px] font-semibold uppercase tracking-[0.24em] text-ivory bg-terracotta px-3 py-1">
-              Phase 02
-            </span>
-            <h3 class="mt-5 font-serif text-2xl font-medium text-emeraldNight">
-              High-Velocity Engineering
-            </h3>
-            <p class="mt-4 text-sm sm:text-[15px] text-mutedInk leading-relaxed">
-              We deploy your revitalized brand assets, high-intent lead infrastructure, and multi-channel advertising campaigns engineered for measurable conversion.
-            </p>
-            <div class="mt-7 pt-5 border-t border-hairline flex items-center justify-between text-xs uppercase tracking-[0.16em] text-mutedInk">
-              <span>Weeks 03–06</span>
-              <span class="text-terracotta font-semibold">Full Launch</span>
-            </div>
-          </div>
-
-          <div class="reveal py-10 lg:py-12 lg:pl-10">
-            <span class="inline-block text-[10px] font-semibold uppercase tracking-[0.24em] text-emeraldNight bg-gold px-3 py-1">
-              Phase 03
-            </span>
-            <h3 class="mt-5 font-serif text-2xl font-medium text-emeraldNight">
-              Scale &amp; Optimization
-            </h3>
-            <p class="mt-4 text-sm sm:text-[15px] text-mutedInk leading-relaxed">
-              Through continuous cohort analysis, creative iteration, and media reallocation, we compound inbound volume and solidify lasting market dominance.
-            </p>
-            <div class="mt-7 pt-5 border-t border-hairline flex items-center justify-between text-xs uppercase tracking-[0.16em] text-mutedInk">
-              <span>Ongoing</span>
-              <span class="text-gold font-semibold">Compounding Scale</span>
-            </div>
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a
+              id="whatsapp-join-link"
+              href="https://chat.whatsapp.com/REPLACE_WITH_INVITE_CODE"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2.5 px-6 py-3 text-xs sm:text-sm uppercase tracking-[0.14em] font-semibold bg-gold text-emeraldNight hover:bg-ivory transition-colors"
+            >
+              <span>Join WhatsApp Group</span>
+            </a>
+            <button
+              type="button"
+              id="copy-gbn-link"
+              class="px-5 py-3 text-xs sm:text-sm uppercase tracking-[0.14em] font-semibold border border-ivory/35 text-ivory hover:border-gold hover:text-gold transition-colors"
+            >
+              Copy Invite Link
+            </button>
+            <span id="gbn-status" role="status" aria-live="polite" class="text-xs text-gold"></span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. NEW Community Section: Global Business Network (GBN) -->
-    <section id="gbn" class="py-20 sm:py-28 lg:py-32 bg-parchment/45 border-b border-hairline">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
-        <div class="reveal relative hero-emerald text-ivory border border-gold/50 p-8 sm:p-12 lg:p-16 overflow-hidden shadow-xl shadow-emeraldNight/15">
-          <div class="absolute inset-0 arch-grid-light opacity-35 pointer-events-none" aria-hidden="true"></div>
-          <div class="relative z-10 max-w-4xl mx-auto text-center">
-            <span class="inline-flex items-center gap-2 text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.26em] text-goldLight border border-gold/40 bg-emeraldNight/50 px-4 py-1.5 mb-6">
-              <span class="w-2 h-2 rounded-full bg-whatsapp animate-pulse" aria-hidden="true"></span>
-              Official Community &bull; Founders, Marketers &amp; Dealmakers
-            </span>
-
-            <h2 class="font-serif text-3xl sm:text-5xl font-medium tracking-[-0.015em] text-ivory">
-              Global Business Network <span class="text-goldLight">(GBN)</span>
-            </h2>
-
-            <p class="mt-5 text-sm sm:text-base text-ivory/80 leading-relaxed max-w-2xl mx-auto">
-              Step inside our private executive WhatsApp community built for ambitious entrepreneurs, sales leaders, marketers, and brand builders exchanging daily growth insights, strategic partnerships, and direct commercial opportunities.
-            </p>
-
-            <!-- 3 Community Value Pillars -->
-            <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 text-left">
-              <div class="bg-emeraldNight/55 border border-ivory/15 p-5">
-                <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-goldLight mb-1.5">01 &bull; Network</p>
-                <p class="text-sm font-semibold text-ivory">High-Signal Networking</p>
-                <p class="text-xs text-ivory/70 mt-1.5 leading-relaxed">Connect directly with vetted founders, executives, and decision-makers across industries.</p>
-              </div>
-              <div class="bg-emeraldNight/55 border border-ivory/15 p-5">
-                <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-goldLight mb-1.5">02 &bull; Insights</p>
-                <p class="text-sm font-semibold text-ivory">Growth &amp; Sales Playbooks</p>
-                <p class="text-xs text-ivory/70 mt-1.5 leading-relaxed">Practical daily breakdowns on marketing, paid ads, closing deals, and brand positioning.</p>
-              </div>
-              <div class="bg-emeraldNight/55 border border-ivory/15 p-5">
-                <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-goldLight mb-1.5">03 &bull; Access</p>
-                <p class="text-sm font-semibold text-ivory">Direct Deal Flow &amp; Collabs</p>
-                <p class="text-xs text-ivory/70 mt-1.5 leading-relaxed">Discover referrals, joint ventures, hiring leads, and exclusive partner briefings first.</p>
-              </div>
-            </div>
-
-            <!-- WhatsApp CTA + Copy Link Utility -->
-            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                href="https://chat.whatsapp.com/REPLACE_WITH_INVITE_CODE"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 text-xs font-bold uppercase tracking-[0.18em] bg-whatsapp text-emeraldNight hover:bg-[#32e074] transition-colors duration-300 shadow-lg shadow-emeraldNight/40"
-              >
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z" />
-                </svg>
-                <span>Join the GBN WhatsApp Group</span>
-              </a>
-
-              <button
-                id="copyGbnLinkBtn"
-                type="button"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 text-xs font-semibold uppercase tracking-[0.18em] border border-goldLight/60 text-goldLight hover:bg-goldLight/15 transition-colors duration-300"
-              >
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <span id="copyGbnLabel">Copy Group Link</span>
-              </button>
-            </div>
-            <p class="mt-4 text-[11px] text-ivory/55">
-              Placeholder invite URL active &mdash; replace <code class="text-goldLight/90">REPLACE_WITH_INVITE_CODE</code> with your live WhatsApp group link.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. Executive / Partner Endorsement -->
-    <section class="py-20 sm:py-28 bg-emeraldNight text-ivory border-b border-gold/30">
-      <div class="max-w-4xl mx-auto px-5 sm:px-8 lg:px-12 text-center reveal">
-        <p class="text-[11px] font-semibold uppercase tracking-[0.28em] text-goldLight mb-6">
-          Partner Endorsement
-        </p>
-        <div class="font-serif text-6xl leading-none text-gold/70 mb-2" aria-hidden="true">&ldquo;</div>
-        <blockquote class="font-serif text-2xl sm:text-3xl lg:text-[2.35rem] leading-[1.35] font-normal italic text-ivory/95">
-          O. Edohen University rebuilt our entire commercial narrative and acquisition engine in ninety days. Qualified enterprise pipeline grew by more than 300%, and our brand finally commands the pricing power our product deserves.
-        </blockquote>
-        <div class="mt-10 pt-8 border-t border-gold/25 inline-flex flex-col items-center">
-          <p class="text-sm font-semibold uppercase tracking-[0.2em] text-goldLight">
-            Chinedu Okafor
-          </p>
-          <p class="mt-1.5 text-xs tracking-[0.14em] uppercase text-ivory/65">
-            Chief Executive Officer, Meridian Capital Group
+    <section id="contact" class="py-16 sm:py-24 reveal">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-5">
+          <p class="text-[11px] uppercase tracking-[0.22em] text-brass font-semibold">Partnership Brief</p>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl text-emeraldNight">Scope your next growth cycle.</h2>
+          <p class="mt-4 text-sm sm:text-base text-muted leading-relaxed">
+            Share your primary objective and timeline. We review every brief directly and respond within one business day.
           </p>
         </div>
-      </div>
-    </section>
 
-    <!-- 9. Registrar & Admissions (The Inquiry Brief) -->
-    <section id="contact" class="py-20 sm:py-28 lg:py-32">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
-          <div class="reveal lg:col-span-5 flex flex-col justify-between">
+        <form id="brief-form" novalidate class="lg:col-span-7 bg-surface border border-ink/10 p-6 sm:p-8 space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
             <div>
-              <p class="text-[11px] font-semibold uppercase tracking-[0.25em] text-terracotta mb-3">
-                Registrar &amp; Admissions
-              </p>
-              <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.015em] text-emeraldNight">
-                Enter the Cohort
-              </h2>
-              <p class="mt-5 text-sm sm:text-base text-mutedInk leading-relaxed max-w-md">
-                We accept a limited number of partner organizations each quarter to ensure senior-level focus and extraordinary commercial outcomes.
-              </p>
+              <label for="full-name" class="block text-xs uppercase tracking-[0.14em] font-semibold text-ink">Full Name</label>
+              <input id="full-name" name="fullName" type="text" required class="mt-2 w-full px-3.5 py-2.5 bg-ivory border border-ink/20 text-sm" />
+              <p class="field-error hidden mt-1 text-xs text-terracotta" id="err-full-name">Enter your name.</p>
             </div>
-
-            <div class="mt-12 space-y-6 border-t border-hairline pt-8 text-sm">
-              <div>
-                <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-mutedInk mb-1">
-                  Direct Inquiries
-                </p>
-                <a
-                  href="mailto:inquiries@oedohenuniversity.com"
-                  class="font-serif text-lg text-emeraldDeep hover:text-terracotta transition-colors"
-                >
-                  oedohenuniversity@gmail.com
-                </a>
-              </div>
-              <div class="grid grid-cols-2 gap-6">
-                <div>
-                  <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-mutedInk mb-1">
-                    Operating Hours
-                  </p>
-                  <p class="text-obsidian/90">Mon &ndash; Fri, 08:30 &ndash; 18:00 WAT</p>
-                </div>
-                <div>
-                  <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-mutedInk mb-1">
-                    Response Timeline
-                  </p>
-                  <p class="text-emeraldDeep font-semibold">Within 24 Hours</p>
-                </div>
-              </div>
+            <div>
+              <label for="work-email" class="block text-xs uppercase tracking-[0.14em] font-semibold text-ink">Work Email</label>
+              <input id="work-email" name="email" type="email" required class="mt-2 w-full px-3.5 py-2.5 bg-ivory border border-ink/20 text-sm" />
+              <p class="field-error hidden mt-1 text-xs text-terracotta" id="err-work-email">Enter a valid email address.</p>
             </div>
           </div>
 
-          <div class="reveal lg:col-span-7 bg-parchment/70 border border-hairline border-t-4 border-t-emeraldDeep p-7 sm:p-10 lg:p-12">
-            <form id="inquiryForm" novalidate class="space-y-6">
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div>
-                  <label for="fullName" class="block text-[11px] font-semibold uppercase tracking-[0.18em] text-obsidian mb-2">
-                    Full Name *
-                  </label>
-                  <input
-                    id="fullName"
-                    name="fullName"
-                    type="text"
-                    required
-                    placeholder="e.g., Adaobi Nwosu"
-                    class="w-full px-4 py-3 bg-alabaster border border-hairline text-sm text-obsidian placeholder:text-mutedInk/60 focus:outline-none focus:border-obsidian transition-colors"
-                  />
-                </div>
-                <div>
-                  <label for="companyName" class="block text-[11px] font-semibold uppercase tracking-[0.18em] text-obsidian mb-2">
-                    Company Name *
-                  </label>
-                  <input
-                    id="companyName"
-                    name="companyName"
-                    type="text"
-                    required
-                    placeholder="e.g., Vespera Holdings"
-                    class="w-full px-4 py-3 bg-alabaster border border-hairline text-sm text-obsidian placeholder:text-mutedInk/60 focus:outline-none focus:border-obsidian transition-colors"
-                  />
-                </div>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div>
-                  <label for="primaryGoal" class="block text-[11px] font-semibold uppercase tracking-[0.18em] text-obsidian mb-2">
-                    Primary Goal *
-                  </label>
-                  <select
-                    id="primaryGoal"
-                    name="primaryGoal"
-                    required
-                    class="w-full px-4 py-3 bg-alabaster border border-hairline text-sm text-obsidian focus:outline-none focus:border-obsidian transition-colors"
-                  >
-                    <option value="">Select primary goal</option>
-                    <option value="Lead & Sales Generation">Lead &amp; Sales Generation</option>
-                    <option value="Brand Architecture">Brand Architecture</option>
-                    <option value="High-Impact Advertising">High-Impact Advertising</option>
-                    <option value="Full Growth System">Full Growth System</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="budgetBracket" class="block text-[11px] font-semibold uppercase tracking-[0.18em] text-obsidian mb-2">
-                    Budget Bracket *
-                  </label>
-                  <select
-                    id="budgetBracket"
-                    name="budgetBracket"
-                    required
-                    class="w-full px-4 py-3 bg-alabaster border border-hairline text-sm text-obsidian focus:outline-none focus:border-obsidian transition-colors"
-                  >
-                    <option value="">Select budget range</option>
-                    <option value="₦5M – ₦15M / $5k – $15k">&#8358;5M &ndash; &#8358;15M / $5k &ndash; $15k</option>
-                    <option value="₦15M – ₦40M / $15k – $40k">&#8358;15M &ndash; &#8358;40M / $15k &ndash; $40k</option>
-                    <option value="₦40M – ₦100M / $40k – $100k">&#8358;40M &ndash; &#8358;100M / $40k &ndash; $100k</option>
-                    <option value="₦100M+ / $100k+">&#8358;100M+ / $100k+</option>
-                  </select>
-                </div>
-              </div>
-
-              <div>
-                <label for="projectScope" class="block text-[11px] font-semibold uppercase tracking-[0.18em] text-obsidian mb-2">
-                  Brief Project Scope *
-                </label>
-                <textarea
-                  id="projectScope"
-                  name="projectScope"
-                  rows="4"
-                  required
-                  placeholder="Share your current growth targets, timeline, and key challenges..."
-                  class="w-full px-4 py-3 bg-alabaster border border-hairline text-sm text-obsidian placeholder:text-mutedInk/60 focus:outline-none focus:border-obsidian transition-colors resize-none"
-                ></textarea>
-              </div>
-
-              <p id="formError" class="hidden text-xs font-medium text-red-700" role="alert">
-                Please complete all required fields before submitting your inquiry.
-              </p>
-
-              <button
-                type="submit"
-                class="w-full sm:w-auto inline-flex items-center justify-center px-9 py-4 text-xs font-semibold uppercase tracking-[0.2em] bg-emeraldDeep text-ivory hover:bg-terracotta transition-colors duration-300"
-              >
-                Submit Project Brief
-              </button>
-            </form>
-
-            <!-- Instant Confirmation State -->
-            <div id="formSuccess" class="hidden text-center py-10">
-              <div class="w-12 h-12 mx-auto border border-racing text-racing flex items-center justify-center mb-6">
-                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M5 13l4 4L19 7" />
-                </svg>
-              </div>
-              <h3 class="font-serif text-2xl sm:text-3xl text-obsidian">
-                Inquiry Received
-              </h3>
-              <p class="mt-3 text-sm text-mutedInk max-w-md mx-auto leading-relaxed">
-                Thank you, <span id="confirmName" class="text-obsidian font-medium"></span>. Our managing partners have received your brief and will respond within 24 hours.
-              </p>
-              <button
-                id="resetFormBtn"
-                type="button"
-                class="mt-8 px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.18em] border border-obsidian text-obsidian hover:bg-obsidian hover:text-alabaster transition-colors"
-              >
-                Submit Another Brief
-              </button>
-            </div>
+          <div>
+            <label for="scope-select" class="block text-xs uppercase tracking-[0.14em] font-semibold text-ink">Primary Focus</label>
+            <select id="scope-select" name="scope" class="mt-2 w-full px-3.5 py-2.5 bg-ivory border border-ink/20 text-sm">
+              <option value="Marketing">Marketing</option>
+              <option value="Sales">Sales &amp; Lead Generation</option>
+              <option value="Advertising">Advertising</option>
+              <option value="Branding">Branding</option>
+            </select>
           </div>
-        </div>
+
+          <div>
+            <label for="brief-notes" class="block text-xs uppercase tracking-[0.14em] font-semibold text-ink">Project Notes</label>
+            <textarea id="brief-notes" name="notes" rows="4" class="mt-2 w-full px-3.5 py-2.5 bg-ivory border border-ink/20 text-sm"></textarea>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <button type="submit" class="px-6 py-3 text-xs uppercase tracking-[0.16em] font-semibold bg-emeraldDeep text-ivory hover:bg-emeraldNight transition-colors">
+              Submit Brief
+            </button>
+            <p id="form-status" role="status" aria-live="polite" class="text-sm text-emeraldDeep font-medium"></p>
+          </div>
+        </form>
       </div>
     </section>
   </main>
 
-  <!-- 10. Footer -->
-  <footer class="bg-emeraldNight text-ivory border-t-2 border-gold/50">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-ivory/15">
-        <div>
-          <p class="font-serif text-xl font-semibold tracking-[0.06em] uppercase text-goldLight">
-            O. Edohen University
-          </p>
-          <p class="mt-3 text-sm text-ivory/75 leading-relaxed max-w-xs">
-            An elite commercial growth institution specializing in Marketing, Lead &amp; Sales Generation, Advertising, and Brand Architecture.
-          </p>
-        </div>
-
-        <div>
-          <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-goldLight mb-4">
-            Navigation
-          </p>
-          <ul class="space-y-2.5 text-sm text-ivory/80">
-            <li><a href="#work" class="hover:text-goldLight transition-colors">The Work</a></li>
-            <li><a href="#practices" class="hover:text-goldLight transition-colors">Core Practices</a></li>
-            <li><a href="#methodology" class="hover:text-goldLight transition-colors">Methodology</a></li>
-            <li><a href="#gbn" class="hover:text-whatsapp transition-colors">Global Business Network (GBN)</a></li>
-            <li><a href="#contact" class="hover:text-goldLight transition-colors">Admissions &amp; Contact</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-goldLight mb-4">
-            Office &amp; Inquiries
-          </p>
-          <p class="text-sm text-ivory/85">
-            oedohenuniversity@gmail.com
-          </p>
-          <p class="text-sm text-ivory/65 mt-1.5">
-            Mon &ndash; Fri, 08:30 &ndash; 18:00 WAT
-          </p>
-          <p class="mt-4 inline-block text-[10px] font-semibold uppercase tracking-[0.22em] text-goldLight border border-gold/40 px-2.5 py-1">
-            Private Client Inquiries Only
-          </p>
-        </div>
-      </div>
-
-      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/60">
-        <p>&copy; 2026 O. Edohen University. All rights reserved.</p>
-        <p class="uppercase tracking-[0.18em] text-[10px] text-goldLight/80">Marketing &bull; Sales &bull; Advertising &bull; Branding</p>
-      </div>
+  <footer class="border-t border-ink/10 py-8 bg-surface text-sm text-muted">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <p class="font-serif text-emeraldNight font-semibold">O. Edohen University</p>
+      <p class="text-xs">Marketing &middot; Sales &middot; Advertising &middot; Branding &middot; Global Business Network (GBN)</p>
     </div>
   </footer>
 
-  <!-- Case Study Slide-Over Drawer -->
-  <div id="caseDrawerBackdrop" class="drawer-backdrop fixed inset-0 z-50 bg-obsidian/50 backdrop-blur-xs" aria-hidden="true">
-    <div
-      id="caseDrawerPanel"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="drawerTitle"
-      class="drawer-panel absolute right-0 top-0 bottom-0 w-full max-w-xl bg-alabaster border-l border-hairline flex flex-col overflow-y-auto"
-    >
-      <div class="sticky top-0 z-10 flex items-center justify-between px-6 sm:px-10 py-5 bg-alabaster/95 backdrop-blur-md border-b border-hairline">
-        <span id="drawerTag" class="text-[10px] font-semibold uppercase tracking-[0.22em] text-brass"></span>
-        <button
-          id="closeDrawerBtn"
-          type="button"
-          class="p-2 border border-hairline text-obsidian hover:border-obsidian transition-colors"
-          aria-label="Close case study"
-        >
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-            <path d="M6 6l12 12M18 6L6 18" />
-          </svg>
+  <div id="case-drawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div id="drawer-backdrop" class="fixed inset-0 bg-emeraldNight/65"></div>
+    <aside class="relative ml-auto h-full w-full max-w-lg bg-ivory text-ink p-6 sm:p-8 overflow-y-auto border-l border-ink/15">
+      <div class="flex items-start justify-between gap-4 border-b border-ink/10 pb-4">
+        <div>
+          <p id="drawer-pillar" class="text-xs uppercase tracking-[0.18em] text-brass font-semibold"></p>
+          <h3 id="drawer-title" class="mt-1 font-serif text-2xl text-emeraldNight"></h3>
+        </div>
+        <button type="button" id="drawer-close" class="px-3 py-1.5 text-xs uppercase tracking-[0.14em] border border-ink/20">
+          Close
         </button>
       </div>
-
-      <div class="p-6 sm:p-10 space-y-8 flex-1">
-        <div>
-          <p id="drawerSector" class="text-xs uppercase tracking-[0.18em] text-mutedInk mb-2"></p>
-          <h3 id="drawerTitle" class="font-serif text-3xl sm:text-4xl font-medium text-obsidian leading-tight"></h3>
-          <div class="mt-6 p-5 bg-parchment border border-hairline">
-            <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-mutedInk mb-1">
-              Headline Outcome
-            </p>
-            <p id="drawerMetric" class="font-serif text-2xl sm:text-3xl text-racing tabular-nums"></p>
-          </div>
-        </div>
-
-        <div class="space-y-6 text-sm sm:text-[15px] leading-relaxed text-mutedInk">
-          <div>
-            <h4 class="text-[11px] font-semibold uppercase tracking-[0.22em] text-obsidian mb-2">
-              The Challenge
-            </h4>
-            <p id="drawerChallenge"></p>
-          </div>
-          <div>
-            <h4 class="text-[11px] font-semibold uppercase tracking-[0.22em] text-obsidian mb-2">
-              Strategy
-            </h4>
-            <p id="drawerStrategy"></p>
-          </div>
-          <div>
-            <h4 class="text-[11px] font-semibold uppercase tracking-[0.22em] text-obsidian mb-2">
-              Execution
-            </h4>
-            <p id="drawerExecution"></p>
-          </div>
-          <div>
-            <h4 class="text-[11px] font-semibold uppercase tracking-[0.22em] text-obsidian mb-3">
-              Measurable Outcomes
-            </h4>
-            <ul id="drawerOutcomes" class="space-y-2 text-obsidian/90"></ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="sticky bottom-0 px-6 sm:px-10 py-5 bg-alabaster border-t border-hairline">
-        <button
-          id="requestSimilarBtn"
-          type="button"
-          class="w-full py-4 text-xs font-semibold uppercase tracking-[0.2em] bg-obsidian text-alabaster hover:bg-racing transition-colors duration-300"
-        >
+      <div id="drawer-body" class="mt-6 space-y-5 text-sm leading-relaxed text-muted"></div>
+      <div class="mt-8 pt-6 border-t border-ink/10">
+        <button type="button" id="drawer-request-btn" class="w-full py-3 text-xs uppercase tracking-[0.16em] font-semibold bg-emeraldDeep text-ivory">
           Request Similar Scope
         </button>
       </div>
-    </div>
+    </aside>
   </div>
 
-  <!-- Interactive Application Script -->
-  <script>
-    (function () {
-      // Structured Case Studies Data
-      const caseStudies = [
-        {
-          id: 'meridian-capital',
-          category: 'Lead Gen',
-          goalMap: 'Lead & Sales Generation',
-          sector: 'Institutional Finance',
-          title: 'Meridian Capital Group',
-          metric: '+312% Qualified Lead Velocity',
-          summary: 'Engineered a full-funnel B2B acquisition architecture across paid search, executive LinkedIn, and automated sales qualification.',
-          challenge: 'Despite a strong institutional reputation, Meridian relied almost entirely on referrals and lacked a predictable digital pipeline for high-value mandates.',
-          strategy: 'We segmented decision-makers by asset class and built an authority-led funnel centered on gated market briefings and precision outbound sequencing.',
-          execution: 'Deployed bespoke landing systems, CRM scoring, multi-touch retargeting, and executive thought-leadership advertising across key financial corridors.',
-          outcomes: [
-            '+312% increase in qualified enterprise leads within 90 days',
-            '41% reduction in cost per sales-qualified opportunity',
-            '₦18.4B in attributed institutional pipeline'
-          ],
-          visualTheme: 'dark'
-        },
-        {
-          id: 'kora-estates',
-          category: 'Branding',
-          goalMap: 'Brand Architecture',
-          sector: 'Luxury Real Estate',
-          title: 'Kora Residences & Estates',
-          metric: '8-Month Sell-Out & Rebrand',
-          summary: 'Complete visual identity, editorial narrative, and private-client launch experience for a flagship residential portfolio.',
-          challenge: 'New luxury developments were competing solely on price per square meter, eroding margin and brand differentiation among affluent buyers.',
-          strategy: 'Repositioned Kora from a property developer into a timeless architectural house celebrating craft, heritage, and private living.',
-          execution: 'Created a bespoke crest, refined typographic system, hardbound collector brochures, and a serene digital showcase for international buyers.',
-          outcomes: [
-            '100% of Phase 1 penthouses reserved within 8 months',
-            '22% average price premium above neighboring developments',
-            'Awarded Best Luxury Identity in West Africa'
-          ],
-          visualTheme: 'light'
-        },
-        {
-          id: 'solis-energy',
-          category: 'Advertising',
-          goalMap: 'High-Impact Advertising',
-          sector: 'Commercial Energy',
-          title: 'Solis Industrial Power',
-          metric: '11.4x Return on Ad Spend',
-          summary: 'Omnichannel executive advertising campaign uniting digital demand capture with strategic out-of-home airport placements.',
-          challenge: 'Enterprise manufacturers viewed industrial solar as risky and capital-heavy, slowing down Solis’s commercial expansion.',
-          strategy: 'Shifted the creative angle from environmental messaging to CFO-grade reliability, uptime guarantees, and rapid payback economics.',
-          execution: 'Produced a high-contrast editorial campaign spanning programmatic display, trade publications, executive video, and prime airport lounges.',
-          outcomes: [
-            '11.4x blended return on advertising spend across 2 quarters',
-            '4.8x lift in branded executive search volume',
-            '64 commercial factory consultations booked'
-          ],
-          visualTheme: 'racing'
-        },
-        {
-          id: 'verve-atelier',
-          category: 'Branding',
-          goalMap: 'Brand Architecture',
-          sector: 'Heritage Consumer Goods',
-          title: 'Verve Atelier',
-          metric: '+184% Direct-to-Consumer Revenue',
-          summary: 'Elevated brand architecture and conversion-focused advertising creative for a modern African luxury house.',
-          challenge: 'Strong local word-of-mouth failed to translate into high-margin international online sales due to inconsistent presentation.',
-          strategy: 'Unified visual direction, pricing architecture, and editorial storytelling around scarcity and craftsmanship.',
-          execution: 'Launched a flagship e-commerce narrative, seasonal lookbook advertising, and VIP waitlist mechanics for limited drops.',
-          outcomes: [
-            '+184% year-over-year DTC revenue growth',
-            '3.1x improvement in average order value',
-            '68% repeat purchase rate within 12 months'
-          ],
-          visualTheme: 'brass'
-        }
-      ];
-
-      const caseGrid = document.getElementById('caseGrid');
-      const filterButtons = document.querySelectorAll('.filter-btn');
-
-      // Generate abstract architectural SVG preview for each card
-      function getEditorialVisual(theme, title) {
-        if (theme === 'dark') {
-          return `
-            <div class="relative h-56 sm:h-64 bg-obsidian arch-grid-light overflow-hidden p-8 flex flex-col justify-between border-b border-hairline">
-              <div class="flex justify-between items-start">
-                <span class="text-[10px] tracking-[0.24em] uppercase text-alabaster/60">Case Dossier</span>
-                <span class="w-8 h-8 border border-alabaster/30 rounded-full flex items-center justify-center text-brass text-xs font-serif">I</span>
-              </div>
-              <div class="flex items-end justify-between">
-                <div class="space-y-1.5">
-                  <div class="h-1 w-24 bg-brass"></div>
-                  <div class="h-px w-40 bg-alabaster/30"></div>
-                </div>
-                <span class="font-serif text-4xl text-alabaster/20 italic select-none">01</span>
-              </div>
-            </div>`;
-        }
-        if (theme === 'racing') {
-          return `
-            <div class="relative h-56 sm:h-64 bg-racing arch-grid-light overflow-hidden p-8 flex flex-col justify-between border-b border-hairline">
-              <div class="flex justify-between items-start">
-                <span class="text-[10px] tracking-[0.24em] uppercase text-alabaster/70">Campaign File</span>
-                <span class="w-8 h-8 border border-alabaster/30 flex items-center justify-center text-alabaster text-xs font-serif">III</span>
-              </div>
-              <div class="flex items-end justify-between">
-                <svg class="w-28 h-12 text-alabaster/40" viewBox="0 0 120 48" fill="none" stroke="currentColor" stroke-width="1.2">
-                  <path d="M2 44L32 30L58 34L90 14L118 4" />
-                  <circle cx="90" cy="14" r="3" fill="currentColor" />
-                </svg>
-                <span class="font-serif text-4xl text-alabaster/25 italic select-none">03</span>
-              </div>
-            </div>`;
-        }
-        if (theme === 'brass') {
-          return `
-            <div class="relative h-56 sm:h-64 bg-[#EFE8DF] arch-grid overflow-hidden p-8 flex flex-col justify-between border-b border-hairline">
-              <div class="flex justify-between items-start">
-                <span class="text-[10px] tracking-[0.24em] uppercase text-brass">Brand Archive</span>
-                <span class="w-8 h-8 border border-brass/50 rounded-full flex items-center justify-center text-brass text-xs font-serif">IV</span>
-              </div>
-              <div class="flex items-end justify-between">
-                <div class="w-20 h-20 border border-brass/40 rotate-45 translate-y-10 -translate-x-2"></div>
-                <span class="font-serif text-4xl text-brass/35 italic select-none">04</span>
-              </div>
-            </div>`;
-        }
-        return `
-          <div class="relative h-56 sm:h-64 bg-parchment arch-grid overflow-hidden p-8 flex flex-col justify-between border-b border-hairline">
-            <div class="flex justify-between items-start">
-              <span class="text-[10px] tracking-[0.24em] uppercase text-mutedInk">Identity Monograph</span>
-              <span class="w-8 h-8 border border-obsidian/25 flex items-center justify-center text-obsidian text-xs font-serif">II</span>
-            </div>
-            <div class="flex items-end justify-between">
-              <div class="flex gap-2 items-end">
-                <div class="w-6 h-10 border border-obsidian/25"></div>
-                <div class="w-6 h-16 border border-obsidian/40 bg-obsidian/5"></div>
-                <div class="w-6 h-12 border border-brass/60"></div>
-              </div>
-              <span class="font-serif text-4xl text-obsidian/15 italic select-none">02</span>
-            </div>
-          </div>`;
-      }
-
-      function renderCases(filter) {
-        const filtered = filter === 'All' ? caseStudies : caseStudies.filter((c) => c.category === filter);
-        caseGrid.innerHTML = filtered
-          .map(
-            (item) => `
-          <article
-            data-id="${item.id}"
-            tabindex="0"
-            role="button"
-            aria-label="Open case study for ${item.title}"
-            class="case-card group cursor-pointer bg-ivory border border-hairline hover:border-emeraldDeep transition-colors duration-300 flex flex-col justify-between focus:outline-none focus:border-emeraldDeep"
-          >
-            ${getEditorialVisual(item.visualTheme, item.title)}
-            <div class="p-7 sm:p-9 flex flex-col flex-1 justify-between">
-              <div>
-                <div class="flex items-center justify-between gap-4 mb-4">
-                  <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-terracotta">${item.category}</span>
-                  <span class="text-[11px] uppercase tracking-[0.14em] text-mutedInk">${item.sector}</span>
-                </div>
-                <h3 class="font-serif text-2xl font-medium text-emeraldNight group-hover:text-terracotta transition-colors">
-                  ${item.title}
-                </h3>
-                <p class="mt-3 text-sm text-mutedInk leading-relaxed">
-                  ${item.summary}
-                </p>
-              </div>
-              <div class="mt-7 pt-5 border-t border-hairline flex items-center justify-between gap-4">
-                <span class="font-serif text-lg text-emeraldDeep font-semibold tabular-nums">${item.metric}</span>
-                <span class="text-[11px] font-semibold uppercase tracking-[0.16em] text-emeraldNight group-hover:translate-x-1 transition-transform">
-                  Read Dossier &rarr;
-                </span>
-              </div>
-            </div>
-          </article>
-        `
-          )
-          .join('');
-
-        // Attach click & keyboard handlers to newly rendered cards
-        caseGrid.querySelectorAll('.case-card').forEach((card) => {
-          card.addEventListener('click', () => openDrawer(card.dataset.id));
-          card.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              openDrawer(card.dataset.id);
-            }
-          });
-        });
-      }
-
-      // Filter tab switching (with vibrant terracotta active state)
-      filterButtons.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const filter = btn.dataset.filter;
-          filterButtons.forEach((b) => {
-            b.classList.remove('bg-terracotta', 'text-ivory', 'border-terracotta');
-            b.classList.add('bg-ivory', 'text-mutedInk', 'border-hairline');
-          });
-          btn.classList.remove('bg-ivory', 'text-mutedInk', 'border-hairline');
-          btn.classList.add('bg-terracotta', 'text-ivory', 'border-terracotta');
-          renderCases(filter);
-        });
-      });
-
-      // Copy GBN WhatsApp Group Link Utility
-      const copyGbnLinkBtn = document.getElementById('copyGbnLinkBtn');
-      const copyGbnLabel = document.getElementById('copyGbnLabel');
-      const GBN_WHATSAPP_URL = 'https://chat.whatsapp.com/REPLACE_WITH_INVITE_CODE';
-
-      if (copyGbnLinkBtn) {
-        copyGbnLinkBtn.addEventListener('click', () => {
-          const tempInput = document.createElement('input');
-          tempInput.value = GBN_WHATSAPP_URL;
-          document.body.appendChild(tempInput);
-          tempInput.select();
-          document.execCommand('copy');
-          document.body.removeChild(tempInput);
-
-          copyGbnLabel.textContent = 'Link Copied!';
-          setTimeout(() => {
-            copyGbnLabel.textContent = 'Copy Group Link';
-          }, 2200);
-        });
-      }
-
-      // Slide-over Case Study Drawer
-      const drawerBackdrop = document.getElementById('caseDrawerBackdrop');
-      const drawerPanel = document.getElementById('caseDrawerPanel');
-      const closeDrawerBtn = document.getElementById('closeDrawerBtn');
-      const requestSimilarBtn = document.getElementById('requestSimilarBtn');
-      let activeCase = null;
-
-      function openDrawer(id) {
-        const item = caseStudies.find((c) => c.id === id);
-        if (!item) return;
-        activeCase = item;
-
-        document.getElementById('drawerTag').textContent = item.category;
-        document.getElementById('drawerSector').textContent = item.sector;
-        document.getElementById('drawerTitle').textContent = item.title;
-        document.getElementById('drawerMetric').textContent = item.metric;
-        document.getElementById('drawerChallenge').textContent = item.challenge;
-        document.getElementById('drawerStrategy').textContent = item.strategy;
-        document.getElementById('drawerExecution').textContent = item.execution;
-        document.getElementById('drawerOutcomes').innerHTML = item.outcomes
-          .map(
-            (o) =>
-              `<li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-racing rounded-full mt-2 shrink-0"></span><span>${o}</span></li>`
-          )
-          .join('');
-
-        drawerBackdrop.classList.add('open');
-        drawerPanel.classList.add('open');
-        drawerBackdrop.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeDrawer() {
-        drawerBackdrop.classList.remove('open');
-        drawerPanel.classList.remove('open');
-        drawerBackdrop.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
-      }
-
-      closeDrawerBtn.addEventListener('click', closeDrawer);
-      drawerBackdrop.addEventListener('click', (e) => {
-        if (e.target === drawerBackdrop) closeDrawer();
-      });
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') {
-          closeDrawer();
-          closeMobileMenu();
-        }
-      });
-
-      // Pre-fill Inquiry Form from Case Study Drawer
-      requestSimilarBtn.addEventListener('click', () => {
-        const selectedCase = activeCase;
-        closeDrawer();
-        if (selectedCase) {
-          document.getElementById('primaryGoal').value = selectedCase.goalMap;
-          document.getElementById('projectScope').value = `We are interested in a scope similar to the ${selectedCase.title} engagement (${selectedCase.metric}).`;
-        }
-        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
-      });
-
-      // Mobile Navigation Drawer
-      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-      const mobileMenuClose = document.getElementById('mobileMenuClose');
-      const mobileMenuBackdrop = document.getElementById('mobileMenuBackdrop');
-      const mobileMenuPanel = document.getElementById('mobileMenuPanel');
-
-      function openMobileMenu() {
-        mobileMenuBackdrop.classList.add('open');
-        mobileMenuPanel.classList.add('open');
-        mobileMenuBtn.setAttribute('aria-expanded', 'true');
-        document.body.style.overflow = 'hidden';
-      }
-      function closeMobileMenu() {
-        mobileMenuBackdrop.classList.remove('open');
-        mobileMenuPanel.classList.remove('open');
-        mobileMenuBtn.setAttribute('aria-expanded', 'false');
-        document.body.style.overflow = '';
-      }
-
-      mobileMenuBtn.addEventListener('click', openMobileMenu);
-      mobileMenuClose.addEventListener('click', closeMobileMenu);
-      mobileMenuBackdrop.addEventListener('click', (e) => {
-        if (e.target === mobileMenuBackdrop) closeMobileMenu();
-      });
-      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
-        link.addEventListener('click', closeMobileMenu);
-      });
-
-      // Inquiry Form Validation & Instant Confirmation
-      const inquiryForm = document.getElementById('inquiryForm');
-      const formError = document.getElementById('formError');
-      const formSuccess = document.getElementById('formSuccess');
-      const confirmName = document.getElementById('confirmName');
-      const resetFormBtn = document.getElementById('resetFormBtn');
-
-      inquiryForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const fullName = document.getElementById('fullName').value.trim();
-        const companyName = document.getElementById('companyName').value.trim();
-        const primaryGoal = document.getElementById('primaryGoal').value;
-        const budgetBracket = document.getElementById('budgetBracket').value;
-        const projectScope = document.getElementById('projectScope').value.trim();
-
-        if (!fullName || !companyName || !primaryGoal || !budgetBracket || !projectScope) {
-          formError.classList.remove('hidden');
-          return;
-        }
-
-        formError.classList.add('hidden');
-        confirmName.textContent = fullName;
-        inquiryForm.classList.add('hidden');
-        formSuccess.classList.remove('hidden');
-      });
-
-      resetFormBtn.addEventListener('click', () => {
-        inquiryForm.reset();
-        formSuccess.classList.add('hidden');
-        inquiryForm.classList.remove('hidden');
-      });
-
-      // Scroll-Triggered Reveals via IntersectionObserver
-      const reveals = document.querySelectorAll('.reveal');
-      if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-                observer.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
-        );
-        reveals.forEach((el) => observer.observe(el));
-      } else {
-        reveals.forEach((el) => el.classList.add('visible'));
-      }
-
-      // Initial render of all case studies
-      renderCases('All');
-    })();
-  </script>
+  <script src="./app.js" defer></script>
 </body>
 </html>

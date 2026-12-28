@@ -1,0 +1,72 @@
+:root {
+  --bg-ivory: #FAF7F2;
+  --surface: #F1ECE3;
+  --emerald-deep: #0E3B2E;
+  --emerald-night: #07221A;
+  --brass: #7A5210;
+  --gold: #E5B85B;
+  --terracotta: #B84A27;
+  --ink: #121715;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--emerald-night);
+  color: var(--bg-ivory);
+  padding: 0.75rem 1.25rem;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
+  top: 0.75rem;
+}
+
+.filter-btn {
+  border-color: rgba(18, 23, 21, 0.2);
+  color: var(--ink);
+  background: transparent;
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--emerald-deep);
+  color: var(--emerald-deep);
+}
+
+.filter-btn.is-active {
+  background: var(--emerald-deep);
+  border-color: var(--emerald-deep);
+  color: var(--bg-ivory);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 500ms ease, transform 500ms ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
